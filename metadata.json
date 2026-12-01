@@ -1,0 +1,8 @@
+{
+  "name": "공강메이트 - 미추홀구 캠퍼스",
+  "description": "인천 미추홀구 캠퍼스 공강 시간표 연동 자취 소분·공동구매 및 틈새 루틴 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
